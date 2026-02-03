@@ -1,0 +1,1487 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Moore Supplements | MooreSups</title>
+  <meta name="description" content="Moore Supplements (MooreSups). Order request only. Upfront pricing. Nationwide US shipping." />
+
+  <style>
+    :root{
+      --bg:#07090d;
+      --panel: rgba(255,255,255,.04);
+      --panel2: rgba(255,255,255,.06);
+      --line: rgba(255,255,255,.10);
+      --line2: rgba(255,255,255,.08);
+      --text:#eaf0f8;
+      --muted: rgba(234,240,248,.70);
+      --muted2: rgba(234,240,248,.55);
+      --accent:#7ce7ff;
+      --accent2:#b7ffda;
+      --shadow: 0 18px 55px rgba(0,0,0,.55);
+      --shadow2: 0 10px 28px rgba(0,0,0,.35);
+      --r: 18px;
+      --max: 1160px;
+      --focus: 0 0 0 4px rgba(124,231,255,.18);
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      color:var(--text);
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+      background:
+        radial-gradient(900px 650px at 18% -8%, rgba(124,231,255,.16), transparent 55%),
+        radial-gradient(750px 550px at 82% 0%, rgba(183,255,218,.10), transparent 55%),
+        radial-gradient(900px 700px at 50% 110%, rgba(124,231,255,.08), transparent 55%),
+        var(--bg);
+      letter-spacing: .1px;
+    }
+
+    a{color:inherit;text-decoration:none}
+    .wrap{max-width:var(--max);margin:0 auto;padding:22px 18px 70px}
+    .topbar{
+      position:sticky; top:0; z-index:50;
+      backdrop-filter: blur(14px);
+      background: linear-gradient(to bottom, rgba(7,9,13,.80), rgba(7,9,13,.30));
+      border-bottom: 1px solid rgba(255,255,255,.06);
+    }
+
+    header{
+      max-width:var(--max);
+      margin:0 auto;
+      padding:14px 18px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:14px;
+    }
+
+    /* Brand area upgraded */
+    .brand{display:flex;align-items:center;gap:14px;min-width:0}
+    .brand .logo{
+      height:64px;
+      width:260px;
+      border-radius:14px;
+      padding:6px 10px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      background: transparent;
+      border: none;
+      overflow:none;
+	
+    }
+    .brand .logo img{
+      object-fit:contain;
+      width:355%;
+      height:355%;
+      filter: brightness(1.55) contrast(1.1);
+            
+    }
+    .brand .fallback-mark{
+      width:100%;
+      height:100%;
+      border-radius:12px;
+      background: linear-gradient(135deg, rgba(124,231,255,.92), rgba(183,255,218,.55));
+      box-shadow: 0 14px 35px rgba(124,231,255,.10);
+      display:none;
+    }
+
+    .brand .name{display:flex;flex-direction:column;min-width:0}
+    .brand .name b{
+      font-size:18px;
+      letter-spacing:.2px;
+      text-transform:none;
+      white-space:nowrap;
+      overflow:hidden;
+      text-overflow:ellipsis;
+      line-height:1.1;
+    }
+    .brand .name span{font-size:12px;color:var(--muted);margin-top:4px}
+
+    nav{display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+    nav a{
+      font-size:13px;
+      color:var(--muted);
+      padding:10px 10px;
+      border-radius:12px;
+      border: 1px solid transparent;
+    }
+    nav a:hover{
+      color:var(--text);
+      border-color: rgba(255,255,255,.08);
+      background: rgba(255,255,255,.03);
+    }
+
+    .btn{
+      display:inline-flex;align-items:center;justify-content:center;
+      gap:10px;
+      padding:11px 14px;
+      border-radius:14px;
+      font-weight:900;
+      color:#041018;
+      background: linear-gradient(135deg, rgba(124,231,255,.95), rgba(183,255,218,.55));
+      box-shadow: 0 18px 45px rgba(124,231,255,.10);
+      border: 1px solid rgba(255,255,255,.12);
+      transition: transform .15s ease, filter .15s ease;
+    }
+    .btn:hover{transform: translateY(-1px); filter:saturate(1.05)}
+    .btn:active{transform: translateY(0)}
+
+    @keyframes cartPulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.12); }
+      100% { transform: scale(1); }
+    }
+    .cart-pulse { animation: cartPulse 0.3s ease; }
+
+    .hero{
+      padding:46px 0 18px;
+      display:grid;
+      grid-template-columns: 1.12fr .88fr;
+      gap:16px;
+      align-items:stretch;
+    }
+
+    .panel{
+      background: var(--panel);
+      border: 1px solid rgba(255,255,255,.10);
+      border-radius: var(--r);
+      box-shadow: var(--shadow);
+    }
+
+    .hero-left{padding:28px}
+    .eyebrow{
+      display:inline-flex;gap:10px;align-items:center;
+      padding:8px 12px;
+      border-radius:999px;
+      background: rgba(255,255,255,.03);
+      border: 1px solid rgba(255,255,255,.10);
+      color: var(--muted);
+      font-size:13px;
+    }
+
+    h1{
+      margin:16px 0 10px;
+      font-size: clamp(34px, 3.6vw, 52px);
+      line-height:1.03;
+      letter-spacing:-.8px;
+    }
+
+    .lead{
+      margin:0 0 18px;
+      color: var(--muted);
+      font-size:16px;
+      max-width: 62ch;
+    }
+
+    .hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+    .ghost{
+      padding:11px 14px;
+      border-radius:14px;
+      font-weight:900;
+      color: var(--text);
+      background: rgba(255,255,255,.03);
+      border: 1px solid rgba(255,255,255,.10);
+      transition: background .15s ease, transform .15s ease;
+    }
+    .ghost:hover{background: rgba(255,255,255,.05); transform: translateY(-1px)}
+    .ghost:active{transform: translateY(0)}
+
+    .hero-right{padding:18px;display:grid;gap:12px}
+    .tile{
+      padding:16px;
+      border-radius:16px;
+      border: 1px solid rgba(255,255,255,.10);
+      background: rgba(255,255,255,.03);
+      box-shadow: var(--shadow2);
+    }
+    .tile b{display:block;font-size:14px;letter-spacing:.2px}
+    .tile p{margin:8px 0 0;color:var(--muted);font-size:13px;line-height:1.35}
+
+    .trust-strip{
+      margin-top:14px;
+      padding:14px 16px;
+      border-radius:16px;
+      background: rgba(255,255,255,.03);
+      border: 1px solid rgba(255,255,255,.10);
+      display:flex;
+      gap:12px;
+      flex-wrap:wrap;
+      justify-content:space-between;
+      align-items:center;
+    }
+    .trust-strip .note{color:var(--muted);font-size:13px}
+    .chiprow{display:flex;gap:8px;flex-wrap:wrap}
+    .chip{
+      font-size:12px;
+      color: rgba(234,240,248,.86);
+      padding:7px 10px;
+      border-radius:999px;
+      border: 1px solid rgba(255,255,255,.10);
+      background: rgba(124,231,255,.06);
+    }
+
+    .section-head{
+      margin:22px 0 10px;
+      display:flex;
+      align-items:flex-end;
+      justify-content:space-between;
+      gap:12px;
+      flex-wrap:wrap;
+    }
+    .section-head h2{
+      margin:0;
+      font-size:14px;
+      letter-spacing: .7px;
+      text-transform: uppercase;
+      color: rgba(234,240,248,.90);
+    }
+    .section-head span{font-size:13px;color:var(--muted)}
+
+    .controls{
+      display:flex;
+      gap:10px;
+      flex-wrap:wrap;
+      align-items:center;
+    }
+    .search{
+      min-width: 240px;
+      flex: 1;
+      max-width: 420px;
+      padding:11px 12px;
+      border-radius:14px;
+      border: 1px solid rgba(255,255,255,.10);
+      background: rgba(0,0,0,.18);
+      color: var(--text);
+      outline:none;
+    }
+    .search:focus{box-shadow: var(--focus)}
+    .filter{
+      padding:11px 12px;
+      border-radius:14px;
+      border: 1px solid rgba(255,255,255,.10);
+      background: rgba(255,255,255,.03);
+      color: var(--text);
+      outline:none;
+    }
+    .filter:focus{box-shadow: var(--focus)}
+
+    .grid{
+      display:grid;
+      gap:12px;
+      grid-template-columns: repeat(12, 1fr);
+      margin-top: 10px;
+    }
+    .card{
+      grid-column: span 4;
+      border-radius: var(--r);
+      border: 1px solid rgba(255,255,255,.10);
+      background: rgba(255,255,255,.03);
+      box-shadow: var(--shadow2);
+      overflow:hidden;
+      display:flex;
+      flex-direction:column;
+      min-height: 176px;
+      transition: transform .15s ease, background .15s ease, border-color .15s ease;
+    }
+    .card:hover{
+      transform: translateY(-2px);
+      background: rgba(255,255,255,.04);
+      border-color: rgba(255,255,255,.14);
+    }
+    .card .inner{padding:16px}
+    .meta{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+    .title b{display:block;font-size:15px;letter-spacing:.2px}
+    .title span{display:block;margin-top:4px;font-size:12px;color:var(--muted)}
+    .price{font-weight:950;font-size:15px;white-space:nowrap}
+    .desc{margin:10px 0 0;color:var(--muted);font-size:13px;line-height:1.35}
+    .tags{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap}
+    .tag{
+      font-size:12px;
+      padding:6px 9px;
+      border-radius:999px;
+      border: 1px solid rgba(255,255,255,.10);
+      background: rgba(255,255,255,.03);
+      color: rgba(234,240,248,.85);
+    }
+    .card .actions{
+      margin-top:auto;
+      padding:12px;
+      border-top: 1px solid rgba(255,255,255,.08);
+      background: rgba(0,0,0,.10);
+      display:flex;
+      gap:10px;
+      align-items:center;
+      justify-content:space-between;
+    }
+    .add{
+      width:100%;
+      border:0;
+      border-radius:14px;
+      padding:11px 12px;
+      font-weight:950;
+      cursor:pointer;
+      color: var(--text);
+      background: rgba(124,231,255,.14);
+      border: 1px solid rgba(255,255,255,.10);
+      transition: background .15s ease;
+    }
+    .add:hover{background: rgba(124,231,255,.22)}
+    .add:focus{box-shadow: var(--focus)}
+
+    .notice{
+      margin-top:12px;
+      padding:14px 16px;
+      border-radius:16px;
+      border: 1px solid rgba(255,255,255,.10);
+      background: rgba(0,0,0,.16);
+      color: var(--muted);
+      font-size:13px;
+      line-height:1.4;
+    }
+
+    .policies{
+      display:grid;
+      gap:12px;
+      grid-template-columns: repeat(12, 1fr);
+      margin-top: 10px;
+    }
+    .policy{
+      grid-column: span 6;
+      padding:16px;
+      border-radius: var(--r);
+      border: 1px solid rgba(255,255,255,.10);
+      background: rgba(255,255,255,.03);
+      box-shadow: var(--shadow2);
+    }
+    .policy b{display:block;font-size:14px;letter-spacing:.2px}
+    .policy p{margin:10px 0 0;color:var(--muted);font-size:13px;line-height:1.4}
+    .policy ul{margin:10px 0 0; padding-left:18px; color:var(--muted); font-size:13px}
+    .policy li{margin:6px 0}
+
+    .trust-grid{
+      display:grid;
+      gap:12px;
+      grid-template-columns: repeat(12, 1fr);
+      margin-top: 10px;
+    }
+    .trust-card{
+      grid-column: span 4;
+      padding:16px;
+      border-radius: var(--r);
+      border: 1px solid rgba(255,255,255,.10);
+      background: rgba(255,255,255,.03);
+      box-shadow: var(--shadow2);
+    }
+    .trust-card b{display:block;font-size:14px;letter-spacing:.2px}
+    .trust-card p{margin:10px 0 0;color:var(--muted);font-size:13px;line-height:1.45}
+    .trust-card ul{margin:10px 0 0; padding-left:18px; color:var(--muted); font-size:13px; line-height:1.45}
+    .trust-card li{margin:6px 0}
+
+    .mini-form{
+      margin-top:12px;
+      display:grid;
+      gap:10px;
+    }
+    .mini-form input, .mini-form textarea{
+      width:100%;
+      padding:11px 12px;
+      border-radius:14px;
+      border: 1px solid rgba(255,255,255,.10);
+      background: rgba(0,0,0,.18);
+      color: var(--text);
+      outline:none;
+    }
+    .mini-form input:focus, .mini-form textarea:focus{box-shadow: var(--focus)}
+    .mini-form textarea{min-height:90px; resize:vertical}
+
+    .mini-actions{
+      display:flex;
+      gap:10px;
+      flex-wrap:wrap;
+      align-items:center;
+    }
+    .mini-btn{
+      border:0;
+      border-radius:14px;
+      padding:12px 14px;
+      font-weight:950;
+      cursor:pointer;
+      color:#041018;
+      background: linear-gradient(135deg, rgba(124,231,255,.95), rgba(183,255,218,.55));
+      border: 1px solid rgba(255,255,255,.12);
+      transition: transform .15s ease, filter .15s ease;
+    }
+    .mini-btn:hover{transform: translateY(-1px); filter:saturate(1.05)}
+    .mini-btn:active{transform: translateY(0)}
+    .mini-muted{
+      color: var(--muted);
+      font-size:12px;
+      line-height:1.35;
+    }
+
+    details{
+      border: 1px solid rgba(255,255,255,.10);
+      background: rgba(255,255,255,.03);
+      border-radius: 16px;
+      padding: 12px 14px;
+      box-shadow: var(--shadow2);
+    }
+    details + details{margin-top:10px}
+    summary{
+      cursor:pointer;
+      font-weight:900;
+      color: var(--text);
+      outline:none;
+    }
+    details p{margin:10px 0 0; color:var(--muted); font-size:13px; line-height:1.4}
+
+    footer{
+      margin-top:26px;
+      padding-top:18px;
+      border-top: 1px solid rgba(255,255,255,.08);
+      display:flex;
+      justify-content:space-between;
+      gap:12px;
+      flex-wrap:wrap;
+      color: var(--muted);
+      font-size:12px;
+    }
+    .footlinks{display:flex; gap:12px; flex-wrap:wrap}
+    .footlinks a{color: var(--muted); border-bottom: 1px solid transparent}
+    .footlinks a:hover{color: var(--text); border-bottom-color: rgba(255,255,255,.18)}
+
+    .drawer-backdrop{
+      position:fixed;
+      inset:0;
+      background: rgba(0,0,0,.55);
+      opacity:0;
+      pointer-events:none;
+      transition: opacity .18s ease;
+      z-index: 80;
+    }
+    .drawer{
+      position:fixed;
+      top:0;
+      right:0;
+      height:100%;
+      width: min(520px, 92vw);
+      background: rgba(7,9,13,.92);
+      border-left: 1px solid rgba(255,255,255,.10);
+      backdrop-filter: blur(14px);
+      transform: translateX(100%);
+      transition: transform .22s ease;
+      z-index: 90;
+      display:flex;
+      flex-direction:column;
+      box-shadow: var(--shadow);
+    }
+    .drawer.open{transform: translateX(0)}
+    .drawer-backdrop.open{
+      opacity:1;
+      pointer-events:auto;
+    }
+    .drawer-head{
+      padding:16px;
+      display:flex;
+      align-items:flex-start;
+      justify-content:space-between;
+      gap:12px;
+      border-bottom: 1px solid rgba(255,255,255,.08);
+    }
+    .drawer-head b{
+      display:block;
+      font-size:14px;
+      letter-spacing:.7px;
+      text-transform:uppercase;
+    }
+    .drawer-head span{display:block; margin-top:6px; color:var(--muted); font-size:12px; line-height:1.3}
+    .xbtn{
+      border: 1px solid rgba(255,255,255,.10);
+      background: rgba(255,255,255,.03);
+      color: var(--text);
+      border-radius: 12px;
+      width: 38px;
+      height: 38px;
+      font-weight: 950;
+      cursor:pointer;
+      display:grid;
+      place-items:center;
+    }
+    .xbtn:hover{background: rgba(255,255,255,.05)}
+    .drawer-body{
+      padding:16px;
+      overflow:auto;
+      display:flex;
+      flex-direction:column;
+      gap:12px;
+    }
+    .cartlist{margin:0; padding:0; list-style:none; display:grid; gap:10px}
+    .cartitem{
+      display:flex;
+      justify-content:space-between;
+      gap:12px;
+      align-items:center;
+      padding:12px;
+      border-radius:16px;
+      border: 1px solid rgba(255,255,255,.10);
+      background: rgba(255,255,255,.03);
+    }
+    .cartitem b{display:block;font-size:13px}
+    .cartitem span{display:block;margin-top:4px;font-size:12px;color:var(--muted)}
+    .qty{
+      display:flex;align-items:center;gap:8px;
+      border-radius:14px;
+      padding:6px 10px;
+      border: 1px solid rgba(255,255,255,.10);
+      background: rgba(255,255,255,.03);
+    }
+    .qty button{
+      width:28px;height:28px;border-radius:10px;border:0;
+      cursor:pointer;
+      font-weight:950;
+      color: var(--text);
+      background: rgba(124,231,255,.12);
+      border: 1px solid rgba(255,255,255,.10);
+    }
+    .qty button:hover{background: rgba(124,231,255,.20)}
+    .qty strong{min-width:18px;text-align:center}
+
+    .totals{
+      padding:14px 16px;
+      border-radius:16px;
+      border: 1px solid rgba(255,255,255,.10);
+      background: rgba(0,0,0,.14);
+      color: var(--muted);
+      font-size:13px;
+      line-height:1.5;
+    }
+    .totals b{color: var(--text)}
+    .kv{display:flex; justify-content:space-between; gap:12px}
+    .kv + .kv{margin-top:6px}
+
+    .form{
+      padding:14px 16px;
+      border-radius:16px;
+      border: 1px solid rgba(255,255,255,.10);
+      background: rgba(255,255,255,.03);
+      box-shadow: var(--shadow2);
+    }
+    .formgrid{
+      display:grid;
+      gap:10px;
+      grid-template-columns: 1fr 1fr;
+      margin-top:10px;
+    }
+    .formgrid input, .formgrid textarea{
+      width:100%;
+      padding:11px 12px;
+      border-radius:14px;
+      border: 1px solid rgba(255,255,255,.10);
+      background: rgba(0,0,0,.18);
+      color: var(--text);
+      outline:none;
+    }
+    .formgrid input:focus, .formgrid textarea:focus{box-shadow: var(--focus)}
+    .formgrid textarea{grid-column:1 / -1; min-height:110px; resize:vertical}
+    .full{grid-column:1 / -1}
+    .hint{margin-top:10px; color:var(--muted); font-size:12px; line-height:1.35}
+
+    .actions2{
+      display:flex;
+      gap:10px;
+      flex-wrap:wrap;
+      margin-top:12px;
+      align-items:center;
+    }
+    .send{
+      flex:1;
+      min-width: 220px;
+      border:0;
+      border-radius:14px;
+      padding:12px 14px;
+      font-weight:950;
+      cursor:pointer;
+      color:#041018;
+      background: linear-gradient(135deg, rgba(124,231,255,.95), rgba(183,255,218,.55));
+      border: 1px solid rgba(255,255,255,.12);
+      transition: transform .15s ease, filter .15s ease;
+    }
+    .send:hover{transform: translateY(-1px); filter:saturate(1.05)}
+    .clear{
+      border-radius:14px;
+      padding:12px 14px;
+      font-weight:950;
+      cursor:pointer;
+      color: var(--text);
+      background: rgba(255,255,255,.04);
+      border: 1px solid rgba(255,255,255,.10);
+    }
+    .copy{
+      border-radius:14px;
+      padding:12px 14px;
+      font-weight:950;
+      cursor:pointer;
+      color: var(--text);
+      background: rgba(124,231,255,.10);
+      border: 1px solid rgba(255,255,255,.10);
+    }
+    .copy:hover{background: rgba(124,231,255,.16)}
+
+    .success{
+      display:none;
+      padding:14px 16px;
+      border-radius:16px;
+      border: 1px solid rgba(183,255,218,.22);
+      background: rgba(183,255,218,.08);
+      color: rgba(234,240,248,.92);
+      font-size:13px;
+      line-height:1.4;
+    }
+    .success b{display:block; margin-bottom:6px}
+
+    .sr-only{
+      position:absolute;
+      width:1px;height:1px;
+      padding:0;margin:-1px;
+      overflow:hidden;clip:rect(0,0,0,0);
+      white-space:nowrap;border:0;
+    }
+
+    @media (max-width: 900px){
+      .hero{grid-template-columns:1fr}
+      .card{grid-column: span 12}
+      .policy{grid-column: span 12}
+      .trust-card{grid-column: span 12}
+      .formgrid{grid-template-columns:1fr}
+      nav{display:none}
+      .brand .logo{width:160px;height:46px}
+      .brand .name b{font-size:16px}
+    }
+  </style>
+</head>
+
+<body>
+  <div class="topbar">
+    <header>
+      <div class="brand">
+        <div class="logo" aria-label="Moore Supplements logo">
+          <img id="logoImg" src="logo.png" alt="Moore Supplements logo">
+          <div id="logoFallback" class="fallback-mark" aria-hidden="true"></div>
+        </div>
+        <div class="name">
+          <b>Moore Supplements</b>
+          <span>Order request only • Upfront pricing • US shipping</span>
+        </div>
+      </div>
+
+      <nav>
+        <a href="#catalog">Catalog</a>
+        <a href="#policies">Policies</a>
+        <a href="#quality">Quality</a>
+        <a href="#faq">FAQ</a>
+
+        <a class="btn" href="#" id="openDrawerTop">
+          Cart
+          <span id="cartBadge" style="display:inline-flex;align-items:center;gap:8px;">
+            <span id="cartCount" style="background:rgba(0,0,0,.18);border:1px solid rgba(255,255,255,.18);padding:3px 8px;border-radius:999px;font-weight:950;">0</span>
+            <span id="cartMiniTotal" style="opacity:.9;font-weight:950;">$0</span>
+          </span>
+        </a>
+      </nav>
+    </header>
+  </div>
+
+  <div class="wrap">
+    <section class="hero">
+      <div class="panel hero-left">
+        <div class="eyebrow">• Upfront pricing • Review before invoice</div>
+        <h1>Moore Supplements</h1>
+        <p class="lead">
+          Add what you want to your cart and submit an order request. We confirm your details, then send an invoice.
+          Most requests are handled within 12 to 24 business hours.
+        </p>
+
+        <div class="hero-cta">
+          <a class="btn" href="#catalog">Browse catalog</a>
+          <a class="ghost" href="#" id="openDrawerHero">View cart</a>
+        </div>
+
+        <div class="trust-strip" role="note" aria-label="Key ordering and shipping notes">
+          <div class="note">Flat $20 US shipping per order. BAC water is required for peptides. Syringes and wipes are purchased separately.</div>
+          <div class="chiprow">
+            <span class="chip">Review then invoice</span>
+            <span class="chip">US shipping</span>
+            <span class="chip">Support: mooresups@outlook.com</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel hero-right">
+        <div class="tile">
+          <b>Review before invoice</b>
+          <p>We confirm quantities, totals, and shipping details first, then invoice. Cleaner process, fewer mistakes.</p>
+        </div>
+        <div class="tile">
+          <b>Clear SKUs and sizing</b>
+          <p>Simple product sizing and consistent pricing so you know exactly what you are requesting.</p>
+        </div>
+        <div class="tile">
+          <b>Fast, real support</b>
+          <p>Most requests are confirmed within 12 to 24 business hours. Tracking goes out after processing.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="catalog">
+      <div class="section-head">
+        <div>
+          <h2>Catalog</h2>
+          <span>Search and filter. Add items to your cart.</span>
+        </div>
+        <div class="controls">
+          <input id="q" class="search" type="search" placeholder="Search (example: reta, ghk, bac)" />
+          <select id="cat" class="filter" aria-label="Category filter">
+            <option value="all">All</option>
+            <option value="peptide">Peptides</option>
+            <option value="supplement">Supplements</option>
+            <option value="supply">Supplies</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="grid" class="grid" aria-label="Product grid"></div>
+
+      <div class="notice">
+        Order requests are reviewed before invoicing. This site does not provide medical advice. Products are not intended to diagnose, treat, cure, or prevent disease.
+      </div>
+    </section>
+
+    <section id="policies">
+      <div class="section-head">
+        <div>
+          <h2>Policies</h2>
+          <span>Clear expectations build trust.</span>
+        </div>
+      </div>
+
+      <div class="policies">
+        <div class="policy" id="shipping">
+          <b>Shipping</b>
+          <p>Nationwide US shipping. Shipping fee is $20 per order. Tracking is provided after processing.</p>
+          <ul>
+            <li>Order request submitted, then reviewed and confirmed</li>
+            <li>Invoice issued after confirmation</li>
+            <li>Shipping and tracking sent after processing</li>
+          </ul>
+        </div>
+
+        <div class="policy" id="returns">
+          <b>Refunds and returns</b>
+          <p>Refunds are handled case by case. If an issue occurs with your order, contact support with your order details and we will work to resolve it.</p>
+          <ul>
+            <li>Contact: mooresups@outlook.com</li>
+            <li>Include name, email, and items requested</li>
+          </ul>
+        </div>
+
+        <div class="policy" id="privacy">
+          <b>Privacy</b>
+          <p>We collect only the information needed to respond to order requests and provide support. We do not sell customer information.</p>
+        </div>
+
+        <div class="policy" id="terms">
+          <b>Terms</b>
+          <p>By submitting an order request, you agree to provide accurate information. Orders are confirmed and invoiced after review. No medical advice is provided on this site.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="quality">
+      <div class="section-head">
+        <div>
+          <h2>Quality and verification</h2>
+          <span>Trust is built with clarity, documentation, and consistency.</span>
+        </div>
+      </div>
+
+      <div class="trust-grid">
+        <div class="trust-card">
+          <b>Quality and testing</b>
+          <p>
+            We keep ordering controlled and documentation organized. COA availability depends on the batch and product.
+            If you want COA information for a specific SKU, request it and we will follow up.
+          </p>
+          <ul>
+            <li>Batch and SKU-aware ordering</li>
+            <li>COA available upon request where applicable</li>
+            <li>Clear labeling and consistent catalog structure</li>
+          </ul>
+
+          <div class="mini-actions" style="margin-top:12px;">
+            <button class="mini-btn" type="button" id="requestCoaBtn">Request COA</button>
+          </div>
+          <div class="mini-muted" style="margin-top:10px;">
+            Tip: include the SKU(s) you want COA for and your preferred contact method.
+          </div>
+        </div>
+
+        <div class="trust-card">
+          <b>Verify authenticity</b>
+          <p>
+            If you have a verification code, lot ID, or label reference, submit it here and we will confirm.
+          </p>
+
+          <form id="verifyForm" class="mini-form">
+            <input id="verifyEmail" name="email" type="email" placeholder="Your email" autocomplete="email" required />
+            <input id="verifyCode" name="verification_code" type="text" placeholder="Verification code or Lot ID" required />
+            <textarea id="verifyNotes" name="notes" placeholder="Optional notes (SKU, order date, anything helpful)"></textarea>
+
+            <input type="hidden" id="verifyPage" name="page" value="verify_authenticity" />
+
+            <div class="mini-actions">
+              <button class="mini-btn" type="submit" id="verifyBtn">Submit verification</button>
+            </div>
+
+            <div class="mini-muted">
+              We respond as quickly as possible. For order requests, use the cart drawer for fastest processing.
+            </div>
+          </form>
+        </div>
+
+        <div class="trust-card">
+          <b>Shipping and processing</b>
+          <p>
+            Here is exactly what happens next.
+          </p>
+          <ul>
+            <li>Submit your order request through the cart</li>
+            <li>We confirm within 12 to 24 business hours</li>
+            <li>Invoice is issued after confirmation</li>
+            <li>Shipping is a flat $20 per order</li>
+            <li>Tracking is provided after processing</li>
+          </ul>
+          <p class="mini-muted" style="margin-top:10px;">
+            This site does not provide medical advice. Products are not intended to diagnose, treat, cure, or prevent disease.
+          </p>
+        </div>
+      </div>
+
+      <div class="notice" style="margin-top:12px;">
+        Compliance note: This site does not provide medical advice. Products are not intended to diagnose, treat, cure, or prevent disease.
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="section-head">
+        <div>
+          <h2>FAQ</h2>
+          <span>Answer objections before they become doubts.</span>
+        </div>
+      </div>
+
+      <details>
+        <summary>How does order request work?</summary>
+        <p>You build your request from the catalog, submit your details, then we confirm and send an invoice within 12 to 24 business hours.</p>
+      </details>
+
+      <details>
+        <summary>Do you ship nationwide?</summary>
+        <p>Yes, within the US. Shipping is a flat $20 per order. Tracking is provided after processing.</p>
+      </details>
+
+      <details>
+        <summary>Do I need BAC water?</summary>
+        <p>Yes, BAC water is required to reconstitute peptides. BAC water is available in the catalog.</p>
+      </details>
+
+      <details>
+        <summary>Do you sell syringes or wipes?</summary>
+        <p>No. Syringes and wipes are purchased separately.</p>
+      </details>
+
+      <details>
+        <summary>Do you provide medical advice or medical claims?</summary>
+        <p>No. This site does not provide medical advice, and products are not intended to diagnose, treat, cure, or prevent disease.</p>
+      </details>
+    </section>
+
+    <footer>
+      <div>© <span id="y"></span> Moore Supplements</div>
+      <div class="footlinks">
+        <a href="#shipping">Shipping</a>
+        <a href="#returns">Refunds</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#terms">Terms</a>
+      </div>
+      <div>Support: mooresups@outlook.com</div>
+    </footer>
+  </div>
+
+  <div id="backdrop" class="drawer-backdrop" aria-hidden="true"></div>
+
+  <aside id="drawer" class="drawer" aria-label="Cart drawer" aria-hidden="true">
+    <div class="drawer-head">
+      <div>
+        <b>Cart</b>
+        <span>Submit an order request here. We confirm details first, then invoice. Typical turnaround is 12 to 24 business hours. Shipping is $20 per order.</span>
+      </div>
+      <button class="xbtn" type="button" id="closeDrawer" aria-label="Close">×</button>
+    </div>
+
+    <div class="drawer-body">
+      <div class="success" id="successBox" role="status" aria-live="polite">
+        <b>Request received.</b>
+        Thanks. We received your order request. We will review and follow up with confirmation and an invoice within 12 to 24 business hours.
+      </div>
+
+      <ul id="cartList" class="cartlist" aria-label="Cart items"></ul>
+
+      <div class="totals" aria-label="Totals">
+        <div class="kv"><span>Subtotal</span><b id="subTotal">$0</b></div>
+        <div class="kv"><span>Shipping</span><b id="shipFee">$20</b></div>
+        <div class="kv"><span>Estimated total</span><b id="estTotal">$20</b></div>
+      </div>
+
+      <div class="form" aria-label="Order request form">
+        <div style="font-weight:950; letter-spacing:.2px;">Contact + shipping</div>
+
+        <form id="orderForm">
+          <div class="sr-only">
+            <label>Do not fill this out <input name="company" /></label>
+          </div>
+
+          <div class="formgrid">
+            <input id="custName" name="name" type="text" placeholder="Full name" autocomplete="name" required />
+            <input id="custEmail" name="email" type="email" placeholder="Email" autocomplete="email" required />
+            <input id="custPhone" name="phone" type="tel" placeholder="Phone (optional)" autocomplete="tel" />
+
+            <input id="shipLine1" name="shipping_address_line1" type="text" class="full"
+                   placeholder="Shipping address (street + number)" autocomplete="shipping street-address" required />
+
+            <input id="shipLine2" name="shipping_address_line2" type="text" class="full"
+                   placeholder="Apt / Suite (optional)" autocomplete="shipping address-line2" />
+
+            <input id="shipCity" name="shipping_city" type="text"
+                   placeholder="City" autocomplete="shipping address-level2" required />
+
+            <input id="shipState" name="shipping_state" type="text"
+                   placeholder="State (2-letter, example: IL)" autocomplete="shipping address-level1" required />
+
+            <input id="shipZip" name="shipping_zip" type="text"
+                   placeholder="ZIP code" autocomplete="shipping postal-code" required />
+
+            <textarea id="custNotes" name="notes" placeholder="Notes (questions, preferred contact method)"></textarea>
+
+            <input type="hidden" id="orderSummary" name="order_summary" />
+            <input type="hidden" id="orderSubtotal" name="order_subtotal" />
+            <input type="hidden" id="orderShipping" name="order_shipping" />
+            <input type="hidden" id="orderEstimatedTotal" name="order_estimated_total" />
+          </div>
+
+          <div class="actions2">
+            <button class="clear" type="button" id="clearBtn">Clear</button>
+            <button class="copy" type="button" id="copyBtn">Copy order summary</button>
+            <button class="send" type="submit" id="sendBtn">Submit request</button>
+          </div>
+
+          <div class="hint">
+            Order request only. No instant checkout. BAC water is required for peptides. Syringes and wipes are purchased separately.
+            Products are not intended to diagnose, treat, cure, or prevent disease.
+          </div>
+        </form>
+      </div>
+    </div>
+  </aside>
+
+  <script>
+    const SUPPORT_EMAIL = "mooresups@outlook.com";
+    const SHIPPING_FEE = 20;
+
+    const FORM_ENDPOINT_URL = "FORM_ENDPOINT_URL";
+
+    const PRODUCTS = [
+      { sku:"RETA-10", name:"Retatrutide", detail:"10 mg vial", price:125, cat:"peptide", tags:["Peptide"] },
+      { sku:"RETA-15", name:"Retatrutide", detail:"15 mg vial", price:150, cat:"peptide", tags:["Peptide"] },
+      { sku:"RETA-20", name:"Retatrutide", detail:"20 mg vial", price:170, cat:"peptide", tags:["Peptide"] },
+      { sku:"RETA-30", name:"Retatrutide", detail:"30 mg vial", price:230, cat:"peptide", tags:["Peptide"] },
+      { sku:"RETA-40", name:"Retatrutide", detail:"40 mg vial", price:385, cat:"peptide", tags:["Peptide"] },
+      { sku:"RETA-50", name:"Retatrutide", detail:"50 mg vial", price:475, cat:"peptide", tags:["Peptide"] },
+      { sku:"GLOW-PRO", name:"Glow Pro", detail:"GHK 35mg / TB500 10mg / BPC 5mg", price:120, cat:"peptide", tags:["Blend"] },
+      { sku:"GHK-50", name:"GHK-CU", detail:"50 mg", price:45, cat:"peptide", tags:["Peptide"] },
+      { sku:"BAC-30", name:"BAC Water", detail:"30 mL", price:30, cat:"supply", tags:["Supply"] },
+    ];
+
+    function money(n){ return "$" + Number(n).toFixed(0); }
+    function clampStr(s){ return (s || "").toString().trim(); }
+
+    (function(){
+      const img = document.getElementById("logoImg");
+      const fb = document.getElementById("logoFallback");
+      img.addEventListener("error", () => {
+        img.style.display = "none";
+        fb.style.display = "block";
+      });
+    })();
+
+    const drawer = document.getElementById("drawer");
+    const backdrop = document.getElementById("backdrop");
+    const openDrawerTop = document.getElementById("openDrawerTop");
+    const openDrawerHero = document.getElementById("openDrawerHero");
+    const closeDrawerBtn = document.getElementById("closeDrawer");
+
+    function openDrawer(){
+      drawer.classList.add("open");
+      backdrop.classList.add("open");
+      drawer.setAttribute("aria-hidden", "false");
+      backdrop.setAttribute("aria-hidden", "false");
+      setTimeout(() => {
+        const name = document.getElementById("custName");
+        if(name) name.focus();
+      }, 100);
+    }
+    function closeDrawer(){
+      drawer.classList.remove("open");
+      backdrop.classList.remove("open");
+      drawer.setAttribute("aria-hidden", "true");
+      backdrop.setAttribute("aria-hidden", "true");
+    }
+
+    openDrawerTop.addEventListener("click", (e) => { e.preventDefault(); openDrawer(); });
+    openDrawerHero.addEventListener("click", (e) => { e.preventDefault(); openDrawer(); });
+    closeDrawerBtn.addEventListener("click", closeDrawer);
+    backdrop.addEventListener("click", closeDrawer);
+    document.addEventListener("keydown", (e) => { if(e.key === "Escape") closeDrawer(); });
+
+    const cart = new Map();
+
+    function loadCart(){
+      try{
+        const raw = localStorage.getItem("mooresups_cart");
+        if(!raw) return;
+        const items = JSON.parse(raw);
+        if(!Array.isArray(items)) return;
+        for(const it of items){
+          if(it && it.sku && it.qty){
+            const p = PRODUCTS.find(x => x.sku === it.sku);
+            if(p){
+              cart.set(it.sku, { ...p, qty: Math.max(1, Number(it.qty) || 1) });
+            }
+          }
+        }
+      } catch(_){}
+    }
+
+    function saveCart(){
+      try{
+        const items = Array.from(cart.values()).map(it => ({ sku: it.sku, qty: it.qty }));
+        localStorage.setItem("mooresups_cart", JSON.stringify(items));
+      } catch(_){}
+    }
+
+    function cartSubtotal(){
+      let s = 0;
+      for(const it of cart.values()) s += it.price * it.qty;
+      return s;
+    }
+
+    function cartItemCount(){
+      let c = 0;
+      for(const it of cart.values()) c += it.qty;
+      return c;
+    }
+
+    const cartCountEl = document.getElementById("cartCount");
+    const cartMiniTotalEl = document.getElementById("cartMiniTotal");
+
+    function updateCartBadge(){
+      const count = cartItemCount();
+      const sub = cartSubtotal();
+      if(cartCountEl) cartCountEl.textContent = String(count);
+      if(cartMiniTotalEl) cartMiniTotalEl.textContent = money(sub);
+    }
+
+    function pulseCartBadge(){
+      if(!cartCountEl) return;
+      cartCountEl.classList.remove("cart-pulse");
+      void cartCountEl.offsetWidth;
+      cartCountEl.classList.add("cart-pulse");
+    }
+
+    function openDrawerWithPrefill(noteText){
+      openDrawer();
+      const notes = document.getElementById("custNotes");
+      if(notes){
+        const current = clampStr(notes.value);
+        const next = current ? (current + "\n\n" + noteText) : noteText;
+        notes.value = next;
+        notes.focus();
+      }
+    }
+
+    function addItem(sku){
+      const p = PRODUCTS.find(x => x.sku === sku);
+      if(!p) return;
+
+      const wasEmpty = (cart.size === 0);
+
+      const existing = cart.get(sku);
+      if(existing) existing.qty += 1;
+      else cart.set(sku, { ...p, qty: 1 });
+
+      saveCart();
+      renderCart();
+
+      if(wasEmpty){
+        openDrawer();
+      } else {
+        pulseCartBadge();
+      }
+    }
+
+    function changeQty(sku, delta){
+      const it = cart.get(sku);
+      if(!it) return;
+      it.qty += delta;
+      if(it.qty <= 0) cart.delete(sku);
+      saveCart();
+      renderCart();
+    }
+
+    function clearCart(){
+      cart.clear();
+      saveCart();
+      renderCart();
+    }
+
+    const grid = document.getElementById("grid");
+    const q = document.getElementById("q");
+    const cat = document.getElementById("cat");
+
+    function renderGrid(){
+      const query = (q.value || "").trim().toLowerCase();
+      const category = cat.value;
+
+      grid.innerHTML = "";
+      const filtered = PRODUCTS.filter(p => {
+        const matchesQ = !query || (p.name + " " + p.detail + " " + p.sku).toLowerCase().includes(query);
+        const matchesCat = (category === "all") || (p.cat === category);
+        return matchesQ && matchesCat;
+      });
+
+      for(const p of filtered){
+        const el = document.createElement("div");
+        el.className = "card";
+        el.innerHTML = `
+          <div class="inner">
+            <div class="meta">
+              <div class="title">
+                <b>${p.name}</b>
+                <span>${p.detail} • SKU: ${p.sku}</span>
+              </div>
+              <div class="price">${money(p.price)}</div>
+            </div>
+            <div class="desc">Add to cart and submit an order request. We confirm details first, then invoice.</div>
+            <div class="tags">${p.tags.map(t => `<span class="tag">${t}</span>`).join("")}</div>
+          </div>
+          <div class="actions">
+            <button class="add" type="button" aria-label="Add ${p.name} to cart">Add to cart</button>
+          </div>
+        `;
+        el.querySelector("button").addEventListener("click", () => addItem(p.sku));
+        grid.appendChild(el);
+      }
+    }
+
+    q.addEventListener("input", renderGrid);
+    cat.addEventListener("change", renderGrid);
+
+    const cartList = document.getElementById("cartList");
+    const subTotalEl = document.getElementById("subTotal");
+    const shipFeeEl = document.getElementById("shipFee");
+    const estTotalEl = document.getElementById("estTotal");
+    const successBox = document.getElementById("successBox");
+
+    function buildOrderSummary(){
+      const name = clampStr(document.getElementById("custName").value);
+      const email = clampStr(document.getElementById("custEmail").value);
+      const phone = clampStr(document.getElementById("custPhone").value);
+
+      const line1 = clampStr(document.getElementById("shipLine1")?.value);
+      const line2 = clampStr(document.getElementById("shipLine2")?.value);
+      const city  = clampStr(document.getElementById("shipCity")?.value);
+      const state = clampStr(document.getElementById("shipState")?.value);
+      const zip   = clampStr(document.getElementById("shipZip")?.value);
+
+      const notes = clampStr(document.getElementById("custNotes").value);
+
+      let lines = [];
+      lines.push("ORDER REQUEST - Moore Supplements");
+      lines.push("");
+      lines.push("Customer");
+      lines.push("Name: " + (name || "[not provided]"));
+      lines.push("Email: " + (email || "[not provided]"));
+      lines.push("Phone: " + (phone || "[not provided]"));
+      lines.push("");
+      lines.push("Shipping Address:");
+      lines.push(line1 || "[not provided]");
+      if(line2) lines.push(line2);
+      lines.push((city || "[city]") + ", " + (state || "[state]") + " " + (zip || "[zip]"));
+      lines.push("");
+
+      lines.push("Items");
+      if(cart.size === 0){
+        lines.push("[No items selected]");
+      } else {
+        for(const it of cart.values()){
+          lines.push("- " + it.sku + " | " + it.name + " (" + it.detail + ") | Qty: " + it.qty + " | " + money(it.price) + " each");
+        }
+      }
+
+      const sub = cartSubtotal();
+      lines.push("");
+      lines.push("Subtotal: " + money(sub));
+      lines.push("Shipping: $" + SHIPPING_FEE);
+      lines.push("Estimated total: " + money(sub + SHIPPING_FEE));
+      lines.push("");
+      lines.push("Notes");
+      lines.push(notes || "[none]");
+      lines.push("");
+      lines.push("Reminder: BAC water required for peptides. Syringes and wipes are purchased separately.");
+      lines.push("Compliance: This site does not provide medical advice. Products are not intended to diagnose, treat, cure, or prevent disease.");
+
+      return lines.join("\n");
+    }
+
+    function renderCart(){
+      cartList.innerHTML = "";
+
+      if(cart.size === 0){
+        const li = document.createElement("li");
+        li.className = "cartitem";
+        li.innerHTML = `<div><b>No items yet</b><span>Add products from the catalog, then submit your request here.</span></div>`;
+        cartList.appendChild(li);
+      } else {
+        for(const it of cart.values()){
+          const li = document.createElement("li");
+          li.className = "cartitem";
+          li.innerHTML = `
+            <div>
+              <b>${it.name} (${it.detail})</b>
+              <span>${it.sku} • ${money(it.price)} each</span>
+            </div>
+            <div class="qty" aria-label="Quantity controls">
+              <button type="button" aria-label="Decrease" data-dec>−</button>
+              <strong>${it.qty}</strong>
+              <button type="button" aria-label="Increase" data-inc>+</button>
+            </div>
+          `;
+          li.querySelector("[data-dec]").addEventListener("click", () => changeQty(it.sku, -1));
+          li.querySelector("[data-inc]").addEventListener("click", () => changeQty(it.sku, 1));
+          cartList.appendChild(li);
+        }
+      }
+
+      const sub = cartSubtotal();
+      subTotalEl.textContent = money(sub);
+      shipFeeEl.textContent = "$" + SHIPPING_FEE;
+      estTotalEl.textContent = money(sub + SHIPPING_FEE);
+
+      document.getElementById("orderSummary").value = buildOrderSummary();
+      document.getElementById("orderSubtotal").value = String(sub);
+      document.getElementById("orderShipping").value = String(SHIPPING_FEE);
+      document.getElementById("orderEstimatedTotal").value = String(sub + SHIPPING_FEE);
+
+      updateCartBadge();
+    }
+
+    ["custName","custEmail","custPhone","shipLine1","shipLine2","shipCity","shipState","shipZip","custNotes"].forEach(id => {
+      const el = document.getElementById(id);
+      if(!el) return;
+      el.addEventListener("input", () => {
+        document.getElementById("orderSummary").value = buildOrderSummary();
+      });
+    });
+
+    const requestCoaBtn = document.getElementById("requestCoaBtn");
+    if(requestCoaBtn){
+      requestCoaBtn.addEventListener("click", () => {
+        openDrawerWithPrefill(
+          "COA request:\nPlease provide COA information for the following SKU(s):\n- [enter SKU here]\n\nPreferred contact method: [email/text]"
+        );
+      });
+    }
+
+    const verifyForm = document.getElementById("verifyForm");
+    const verifyBtn = document.getElementById("verifyBtn");
+
+    function verifyMailtoFallback(){
+      const email = clampStr(document.getElementById("verifyEmail").value);
+      const code = clampStr(document.getElementById("verifyCode").value);
+      const notes = clampStr(document.getElementById("verifyNotes").value);
+      const subject = encodeURIComponent("Verification Request - Moore Supplements");
+      const body = encodeURIComponent(
+        "VERIFY AUTHENTICITY REQUEST - Moore Supplements\n\n" +
+        "Customer Email: " + (email || "[not provided]") + "\n" +
+        "Verification Code / Lot ID: " + (code || "[not provided]") + "\n\n" +
+        "Notes:\n" + (notes || "[none]")
+      );
+      window.location.href = "mailto:" + SUPPORT_EMAIL + "?subject=" + subject + "&body=" + body;
+    }
+
+    if(verifyForm){
+      verifyForm.addEventListener("submit", async (e) => {
+        e.preventDefault();
+
+        const email = clampStr(document.getElementById("verifyEmail").value);
+        const code = clampStr(document.getElementById("verifyCode").value);
+        if(!email || !code){
+          alert("Please enter your email and a verification code or Lot ID.");
+          return;
+        }
+
+        if(FORM_ENDPOINT_URL === "FORM_ENDPOINT_URL"){
+          verifyMailtoFallback();
+          return;
+        }
+
+        verifyBtn.disabled = true;
+        verifyBtn.textContent = "Submitting...";
+
+        try{
+          const payload = new FormData(verifyForm);
+          const resp = await fetch(FORM_ENDPOINT_URL, {
+            method: "POST",
+            body: payload,
+            headers: { "Accept": "application/json" }
+          });
+
+          if(resp.ok){
+            alert("Verification request received. We will follow up by email.");
+            verifyForm.reset();
+          } else {
+            alert("Submission failed. Opening email fallback.");
+            verifyMailtoFallback();
+          }
+        } catch(_){
+          alert("Submission failed. Opening email fallback.");
+          verifyMailtoFallback();
+        } finally {
+          verifyBtn.disabled = false;
+          verifyBtn.textContent = "Submit verification";
+        }
+      });
+    }
+
+    document.getElementById("clearBtn").addEventListener("click", () => {
+      clearCart();
+      successBox.style.display = "none";
+    });
+
+    document.getElementById("copyBtn").addEventListener("click", async () => {
+      const text = buildOrderSummary();
+      try{
+        await navigator.clipboard.writeText(text);
+        alert("Order summary copied.");
+      } catch(_){
+        alert("Copy failed. You can manually copy from the notes box after submission, or use the email fallback later.");
+      }
+    });
+
+    const form = document.getElementById("orderForm");
+    const sendBtn = document.getElementById("sendBtn");
+
+    function validBeforeSubmit(){
+      const name  = clampStr(document.getElementById("custName").value);
+      const email = clampStr(document.getElementById("custEmail").value);
+
+      const line1 = clampStr(document.getElementById("shipLine1")?.value);
+      const city  = clampStr(document.getElementById("shipCity")?.value);
+      const state = clampStr(document.getElementById("shipState")?.value);
+      const zip   = clampStr(document.getElementById("shipZip")?.value);
+
+      if(!name || !email || !line1 || !city || !state || !zip){
+        alert("Please enter name, email, and full shipping address.");
+        return false;
+      }
+
+      if(!/^\d{5}(-\d{4})?$/.test(zip)){
+        alert("Please enter a valid ZIP code (example: 60136 or 60136-1234).");
+        return false;
+      }
+
+      if(!/^[A-Za-z]{2}$/.test(state)){
+        alert("Please enter a 2-letter state code (example: IL).");
+        return false;
+      }
+
+      if(cart.size === 0){
+        alert("Add at least one item to your cart.");
+        return false;
+      }
+
+      return true;
+    }
+
+    function mailtoFallback(){
+      const subject = encodeURIComponent("Order Request - " + clampStr(document.getElementById("custName").value));
+      const body = encodeURIComponent(buildOrderSummary());
+      window.location.href = "mailto:" + SUPPORT_EMAIL + "?subject=" + subject + "&body=" + body;
+    }
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      successBox.style.display = "none";
+
+      if(!validBeforeSubmit()) return;
+
+      document.getElementById("orderSummary").value = buildOrderSummary();
+      document.getElementById("orderSubtotal").value = String(cartSubtotal());
+      document.getElementById("orderShipping").value = String(SHIPPING_FEE);
+      document.getElementById("orderEstimatedTotal").value = String(cartSubtotal() + SHIPPING_FEE);
+
+      if(FORM_ENDPOINT_URL === "FORM_ENDPOINT_URL"){
+        mailtoFallback();
+        return;
+      }
+
+      sendBtn.disabled = true;
+      sendBtn.textContent = "Submitting...";
+
+      try{
+        const payload = new FormData(form);
+        const resp = await fetch(FORM_ENDPOINT_URL, {
+          method: "POST",
+          body: payload,
+          headers: { "Accept": "application/json" }
+        });
+
+        if(resp.ok){
+          successBox.style.display = "block";
+          form.reset();
+          clearCart();
+          openDrawer();
+        } else {
+          alert("Submission failed. Opening email fallback.");
+          mailtoFallback();
+        }
+      } catch(_){
+        alert("Submission failed. Opening email fallback.");
+        mailtoFallback();
+      } finally {
+        sendBtn.disabled = false;
+        sendBtn.textContent = "Submit request";
+      }
+    });
+
+    document.getElementById("y").textContent = new Date().getFullYear();
+    loadCart();
+    renderGrid();
+    renderCart();
+    updateCartBadge();
+  </script>
+</body>
+</html>
